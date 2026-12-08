@@ -584,16 +584,13 @@ export default function WhoWeAre() {
               <SectionLabel>Why LeadXDeal</SectionLabel>
 
               <AccentHeading>
-                Built around one simple idea.
-              </AccentHeading>
+  Built around one simple idea.
+</AccentHeading>
 
-              
-<div className="mt-7 flex flex-col items-center gap-4">
 <p className="mt-5 text-sm font-medium text-zinc-500 sm:text-base">
   You sell. We build the pipeline.
 </p>
-
-            </motion.div>
+</motion.div>
           </div>
 
           <div className="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
