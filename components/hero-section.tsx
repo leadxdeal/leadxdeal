@@ -76,7 +76,7 @@ const floatingVariants = {
 function CheckIcon({ className = "h-4 w-4" }: { className?: string }) {
   return (
     <span
-      className={`inline-flex shrink-0 items-center justify-center rounded-full bg-[#E8FF00]/10 text-[#E8FF00] ${className}`}
+      className={`inline-flex shrink-0 items-center justify-center rounded-full bg-[#FF6252]/15 text-[#FF6252] ${className}`}
     >
       <Check className="h-3 w-3" strokeWidth={3} />
     </span>
