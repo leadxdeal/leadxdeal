@@ -191,7 +191,7 @@ export const HeroHeader = () => {
                     href="/book-a-call"
                     onClick={handleMenuItemClick}
                   >
-                    Book a Free Strategy Call
+                    Book a Call
                   </Link>
                 </HoverBorderGradient>
 
