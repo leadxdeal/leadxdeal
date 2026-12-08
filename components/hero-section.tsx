@@ -106,68 +106,19 @@ Looking forward to hearing from you. Thank you!`
     <main className="relative overflow-hidden bg-[#E5D5FD] text-[#141414]">
       {/* BACKGROUND EFFECTS */}
       <div className="pointer-events-none absolute inset-0 overflow-hidden">
-        {/* Subtle grid */}
-        <div
-          className="absolute inset-0 opacity-[0.045]"
-          style={{
-            backgroundImage: `
-              linear-gradient(rgba(255,255,255,0.2) 1px, transparent 1px),
-              linear-gradient(90deg, rgba(255,255,255,0.2) 1px, transparent 1px)
-            `,
-            backgroundSize: "54px 54px",
-          }}
-        />
+      <div className="pointer-events-none absolute inset-0 overflow-hidden">
+  <motion.div
+    animate={{ scale: [1, 1.12, 1], opacity: [0.15, 0.3, 0.15] }}
+    transition={{ duration: 10, repeat: Infinity, ease: "easeInOut" }}
+    className="absolute -right-40 -top-40 h-[500px] w-[500px] rounded-full bg-white/70 blur-[120px]"
+  />
 
-        {/* Top lime glow */}
-        <motion.div
-          animate={{
-            x: [0, 70, -30, 0],
-            y: [0, 25, -15, 0],
-            scale: [1, 1.12, 0.95, 1],
-          }}
-          transition={{
-            duration: 16,
-            repeat: Infinity,
-            ease: "easeInOut",
-          }}
-          className="absolute -top-[320px] left-[15%] h-[650px] w-[650px] rounded-full bg-[#E8FF00]/[0.07] blur-[140px]"
-        />
-
-        {/* Turquoise side glow */}
-        <motion.div
-          animate={{
-            x: [0, -60, 30, 0],
-            y: [0, 40, -20, 0],
-            scale: [1, 1.1, 0.95, 1],
-          }}
-          transition={{
-            duration: 14,
-            repeat: Infinity,
-            ease: "easeInOut",
-          }}
-          className="absolute right-[-260px] top-[20%] h-[550px] w-[550px] rounded-full bg-[#20BFC2]/[0.11] blur-[130px]"
-        />
-
-        {/* Lower ambient glow */}
-        <motion.div
-          animate={{
-            opacity: [0.25, 0.55, 0.25],
-            scale: [1, 1.15, 1],
-          }}
-          transition={{
-            duration: 7,
-            repeat: Infinity,
-            ease: "easeInOut",
-          }}
-          className="absolute bottom-[-220px] left-[20%] h-[450px] w-[650px] rounded-full bg-[#007F83]/20 blur-[120px]"
-        />
-
-        {/* Vignette */}
-        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,transparent_15%,rgba(0,0,0,0.42)_100%)]" />
-
-        {/* Bottom fade */}
-        <div className="absolute inset-x-0 bottom-0 h-48 bg-gradient-to-t from-[#070909] to-transparent" />
-      </div>
+  <motion.div
+    animate={{ x: [0, 30, 0], y: [0, 20, 0] }}
+    transition={{ duration: 12, repeat: Infinity, ease: "easeInOut" }}
+    className="absolute -bottom-48 -left-40 h-[500px] w-[500px] rounded-full bg-[#FF6252]/10 blur-[120px]"
+  />
+</div>
 
       {/* HERO CONTENT */}
       <section className="relative z-10 w-full">
