@@ -35,11 +35,16 @@ const transitionVariants = {
   },
 };
 
+const LAVENDER = "#E5D5FD";
+const CORAL = "#FF6252";
+const PURPLE = "#230958";
+const DARK = "#141414";
+
 const stats = [
-  { value: "£150", label: "Per qualified meeting" },
-  { value: "20–30+", label: "Target appointments / month" },
+  { value: "$300", label: "One-time pilot month" },
+  { value: "20–30+", label: "Meetings / month target" },
   { value: "2022", label: "Delivering since" },
-  { value: "£0", label: "Monthly retainer" },
+  { value: "100%", label: "Exclusive leads" },
 ];
 
 const industries = [
