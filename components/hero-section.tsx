@@ -103,7 +103,7 @@ Looking forward to hearing from you. Thank you!`
   );
 
   return (
-    <main className="relative mx-3 overflow-hidden rounded-[2rem] border border-white/[0.08] bg-[#070909] text-white shadow-[0_25px_100px_rgba(0,0,0,0.35)]">
+    <main className="relative overflow-hidden bg-[#E5D5FD] text-[#141414]">
       {/* BACKGROUND EFFECTS */}
       <div className="pointer-events-none absolute inset-0 overflow-hidden">
         {/* Subtle grid */}
